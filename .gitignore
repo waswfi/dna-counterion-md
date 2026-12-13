@@ -1,0 +1,14 @@
+*.dcd
+*.coor
+*.vel
+*.xsc
+*.xst
+*.restart.*
+*.BAK
+*.log
+
+systems/**/*.psf
+systems/**/*.pdb
+__pycache__/
+*.pyc
+.venv/
